@@ -1,0 +1,29 @@
+{
+  "name": "azin-language",
+  "version": "0.0.1",
+  "publisher": "AzinOrg",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "azin",
+        "extensions": [".az"],
+        "aliases": ["Azin", "azin"],
+        "icon": {
+          "light": "./icons/logo.png",
+          "dark": "./icons/logo.png"
+        },
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "azin",
+        "scopeName": "source.az",
+        "path": "./azin.tmLanguage.json"
+      }
+    ]
+  }
+}
